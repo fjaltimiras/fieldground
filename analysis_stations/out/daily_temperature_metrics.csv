@@ -1,0 +1,13 @@
+field,station,station_id,model,variable,grid_elevation_m,n,bias,mae,rmse,r
+Colchagua,Curico,CI000085629,era5,TMAX,214.0,235,-2.564,2.904,3.833,0.859
+Colchagua,Curico,CI000085629,era5,TMIN,214.0,443,-0.172,0.929,1.19,0.939
+Colchagua,Curico,CI000085629,era5_land,TMAX,214.0,235,-3.196,3.467,4.301,0.855
+Colchagua,Curico,CI000085629,era5_land,TMIN,214.0,443,0.736,1.54,1.896,0.912
+Agrelo,Mendoza Aero,AR000087418,era5,TMAX,700.0,307,-3.131,3.352,4.334,0.868
+Agrelo,Mendoza Aero,AR000087418,era5,TMIN,700.0,605,-0.977,1.437,1.758,0.968
+Agrelo,Mendoza Aero,AR000087418,era5_land,TMAX,700.0,307,-4.992,5.017,5.819,0.861
+Agrelo,Mendoza Aero,AR000087418,era5_land,TMIN,700.0,605,-2.155,2.387,2.773,0.951
+Oakville,Napa State Hospital,USC00046074,era5,TMAX,24.0,684,0.481,1.865,2.648,0.902
+Oakville,Napa State Hospital,USC00046074,era5,TMIN,24.0,685,1.881,1.994,2.426,0.901
+Oakville,Napa State Hospital,USC00046074,era5_land,TMAX,24.0,684,0.471,2.287,3.042,0.889
+Oakville,Napa State Hospital,USC00046074,era5_land,TMIN,24.0,685,1.605,1.929,2.452,0.872

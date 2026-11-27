@@ -1,0 +1,7 @@
+field,station,model,common_days,season_days,coverage,gdd_per_day_station,gdd_per_day_reanalysis,gdd_diff_pct,season_diffs_pct
+Colchagua,Curico,era5,158,727,0.217,8.98,7.81,-13.1,-12.9 / -16.0 / -11.9
+Colchagua,Curico,era5_land,158,727,0.217,8.98,7.98,-11.2,-11.7 / -10.0 / -11.4
+Agrelo,Mendoza Aero,era5,258,727,0.355,13.66,11.68,-14.5,-11.7 / -14.7 / -20.2
+Agrelo,Mendoza Aero,era5_land,258,727,0.355,13.66,10.13,-25.8,-22.7 / -25.5 / -33.6
+Oakville,Napa State Hospital,era5,683,735,0.929,8.15,9.3,14.2,16.5 / 14.1 / 12.2
+Oakville,Napa State Hospital,era5_land,683,735,0.929,8.15,9.2,13.0,13.6 / 14.0 / 11.3

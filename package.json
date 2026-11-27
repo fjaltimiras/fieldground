@@ -1,0 +1,18 @@
+{
+  "name": "fieldground",
+  "version": "1.0.0",
+  "description": "Open-source test bed for evaluating tool-calling assistants over Sentinel-2 imagery and reanalysis weather",
+  "license": "AGPL-3.0-only",
+  "author": "Francisco Altimiras",
+  "homepage": "https://github.com/fjaltimiras/fieldground",
+  "repository": { "type": "git", "url": "https://github.com/fjaltimiras/fieldground.git" },
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vercel dev",
+    "check": "node eval/verify_arithmetic.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.101.1"
+  }
+}

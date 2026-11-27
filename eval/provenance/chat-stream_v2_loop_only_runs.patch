@@ -1,0 +1,26 @@
+--- a/api/chat-stream.js
++++ b/api/chat-stream.js
+@@ -771,17 +771,12 @@
+     let finalText   = '';
+ 
+     while (iterations++ < 6) {
+-      // Con plan, la primera ronda va con 'required'. Si el modelo no quiere llamar tools, el proveedor devuelve
+-      // el razonamiento como texto ("We need yield_target.", a veces en otro idioma) o un HTTP 400: ninguna de las
+-      // dos cosas se muestra, la ronda se repite en 'auto'.
+-      const round = choice => completeLLM({ messages, tools: activeTools, tool_choice: choice, max_tokens: 1024 });
+-      let assistantMsg;
+-      if (iterations === 1 && planned.length > 0) {
+-        try { ({ message: assistantMsg } = await round('required')); } catch (e) { assistantMsg = null; }
+-        if (!assistantMsg || !(assistantMsg.tool_calls || []).length) ({ message: assistantMsg } = await round('auto'));
+-      } else {
+-        ({ message: assistantMsg } = await round('auto'));
+-      }
++      const { message: assistantMsg } = await completeLLM({
++        messages,
++        tools: activeTools,
++        tool_choice: iterations === 1 && planned.length ? 'required' : 'auto',
++        max_tokens: 1024,
++      });
+ 
+       const functionCalls = assistantMsg.tool_calls || [];
+       const textContent = (assistantMsg.content || '').replace(/<\/?[a-zA-Z][^>]*>/g, '');

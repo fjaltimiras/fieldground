@@ -1,0 +1,19 @@
+field,station,model,season,season_days,temp_days,temp_coverage,gdd_station,gdd_reanalysis,gdd_diff_pct,prcp_days,prcp_station_mm,prcp_reanalysis_mm
+Colchagua,Curico,era5,2022-23,242,36,0.149,385.9,336.1,-12.9,230,0.3,148.7
+Colchagua,Curico,era5,2023-24,243,29,0.119,323.8,272.1,-16.0,236,69.0,336.1
+Colchagua,Curico,era5,2024-25,242,93,0.384,709.6,625.3,-11.9,234,85.8,176.2
+Colchagua,Curico,era5_land,2022-23,242,36,0.149,385.9,340.6,-11.7,0,0.0,0.0
+Colchagua,Curico,era5_land,2023-24,243,29,0.119,323.8,291.6,-10.0,0,0.0,0.0
+Colchagua,Curico,era5_land,2024-25,242,93,0.384,709.6,628.5,-11.4,0,0.0,0.0
+Agrelo,Mendoza Aero,era5,2022-23,242,100,0.413,1434.4,1266.6,-11.7,63,271.0,108.4
+Agrelo,Mendoza Aero,era5,2023-24,243,102,0.42,1446.4,1233.8,-14.7,53,127.3,206.9
+Agrelo,Mendoza Aero,era5,2024-25,242,56,0.231,643.0,512.9,-20.2,45,64.4,213.9
+Agrelo,Mendoza Aero,era5_land,2022-23,242,100,0.413,1434.4,1108.3,-22.7,0,0.0,0.0
+Agrelo,Mendoza Aero,era5_land,2023-24,243,102,0.42,1446.4,1078.1,-25.5,0,0.0,0.0
+Agrelo,Mendoza Aero,era5_land,2024-25,242,56,0.231,643.0,426.8,-33.6,0,0.0,0.0
+Oakville,Napa State Hospital,era5,2023,245,220,0.898,1646.5,1918.5,16.5,221,230.5,203.1
+Oakville,Napa State Hospital,era5,2024,245,230,0.939,2063.3,2354.6,14.1,235,123.8,119.7
+Oakville,Napa State Hospital,era5,2025,245,233,0.951,1853.6,2080.3,12.2,239,109.9,114.2
+Oakville,Napa State Hospital,era5_land,2023,245,220,0.898,1646.5,1870.6,13.6,0,0.0,0.0
+Oakville,Napa State Hospital,era5_land,2024,245,230,0.939,2063.3,2352.4,14.0,0,0.0,0.0
+Oakville,Napa State Hospital,era5_land,2025,245,233,0.951,1853.6,2062.3,11.3,0,0.0,0.0
