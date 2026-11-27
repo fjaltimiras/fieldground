@@ -3,7 +3,7 @@ message: "If you use this software, please cite it using these metadata."
 type: software
 title: "FieldGround: an open-source test bed for tool-calling assistants over field environmental data"
 version: 1.0.0
-date-released: 2026-12-01
+date-released: 2026-11-27
 license: AGPL-3.0-only
 repository-code: "https://github.com/fjaltimiras/fieldground"
 authors:

@@ -1,7 +1,5 @@
 # FieldGround
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-
 Open-source test bed for evaluating tool-calling assistants over field environmental data.
 
 FieldGround combines Sentinel-2 imagery processed in Google Earth Engine, daily reanalysis weather (Open-Meteo,
